@@ -1,0 +1,10 @@
+{
+  "name": "executive-clean",
+  "fits": ["stage", "desk"],
+  "tone": ["formal", "board", "finance", "proposal"],
+  "why": "Serif titles over a quiet sans: serious without the corporate-blue template look.",
+  "fonts": {"display": "Source Serif 4", "text": "Source Sans 3", "figures": "Source Sans 3"},
+  "colors": {"ink": "1F2A33", "paper": "FBFAF7", "accent": "1F6F5C", "muted": "6C7379",
+             "data": ["1F6F5C", "6C7379", "C9CFD4", "3E4A54"]},
+  "radius": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "dark-keynote",
+  "fits": ["stage", "loop"],
+  "tone": ["keynote", "launch", "product"],
+  "why": "Dark ground for a dark room, one warm accent so the claim is the brightest thing on stage.",
+  "fonts": {"display": "Fraunces", "text": "Familjen Grotesk", "figures": "JetBrains Mono"},
+  "colors": {"ink": "EDEAE3", "paper": "16181D", "accent": "E8B04B", "muted": "8A8F99",
+             "data": ["E8B04B", "8A8F99", "4A4F5A", "C9CCD2"]},
+  "radius": 0
+}

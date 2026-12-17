@@ -1,0 +1,10 @@
+{
+  "name": "swiss-editorial",
+  "fits": ["stage", "desk"],
+  "tone": ["editorial", "research", "design"],
+  "why": "Grotesk on warm paper with one red: reads like a printed report, lets data carry the slide.",
+  "fonts": {"display": "Archivo", "text": "Archivo", "figures": "IBM Plex Mono"},
+  "colors": {"ink": "1C1B19", "paper": "F4F1EA", "accent": "C4301A", "muted": "706C66",
+             "data": ["C4301A", "706C66", "C9C3B8", "5E5A54"]},
+  "radius": 0
+}
